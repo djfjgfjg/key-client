@@ -2,7 +2,7 @@
 
 # key client
 
-A Minecraft 1.7.10 client for Windows.
+A Minecraft 1.7.10 and 1.8.9 client for Windows.
 
 **[download](https://github.com/djfjgfjg/key-client/releases/download/launcher/key-client-Setup.exe)**
 
